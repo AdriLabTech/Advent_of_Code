@@ -8,6 +8,8 @@ Todos los lenguajes comparten la misma disposición de datos y el mismo contrato
 Advent_of_Code/
 ├── java/  python/  rust/  csharp/  cpp/   # un directorio por lenguaje (autocontenido)
 ├── scripts/new_day.py                     # generador de esqueletos de día
+├── scripts/update_progress.py             # regenera la sección Progreso del README
+├── .github/workflows/progress.yml         # ejecuta lo anterior en cada push a main
 ├── inputs/<año>/dayNN.txt                 # LOCAL, ignorado por git
 ├── enunciados/<año>/dayNN.md              # LOCAL, ignorado por git
 ├── docs/                                  # documentación común
@@ -47,4 +49,4 @@ Las normas de Advent of Code prohíben redistribuir los textos de los puzzles y 
 1. Crear `<lenguaje>/` con núcleo, ejecutor y plantilla siguiendo el contrato.
 2. Registrar su generador en `scripts/new_day.py` (`GENERATORS`).
 3. Añadir sus artefactos de compilación a `.gitignore`.
-4. Añadir una columna a las tablas de progreso del README raíz.
+4. Añadirlo a `LANGS` en `scripts/update_progress.py` (rutas y nombres de `part1`/`part2`) y a `paths` en `.github/workflows/progress.yml`; la columna del README se genera sola.

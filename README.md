@@ -55,6 +55,44 @@ Sin día = año completo; `--example` usa `dayNN.example.txt` (no disponible en 
 
 Despliega cada sección para ver su información. Cada celda enlaza a la solución (✅) o queda pendiente (⬜); el número de día enlaza al puzzle en adventofcode.com.
 
+<!-- PROGRESS:START (generado por scripts/update_progress.py; no editar a mano) -->
+
+```mermaid
+xychart-beta
+    title "Estrellas por edición"
+    x-axis ["2015", "2016", "2025", "2026"]
+    y-axis "Estrellas" 0 --> 50
+    bar [50, 2, 24, 2]
+```
+
+<details>
+<summary><b>🎅 Progreso 2026</b> — 1/12 días · 2 ⭐ · verificado en 1 lenguaje</summary>
+
+| Día | ☕ Java | 🐍 Python | 🦀 Rust | 🟣 C# | ⚙️ C++ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| [01](https://adventofcode.com/2026/day/1) | ⬜ | [✅](python/y2026/day01.py) | ⬜ | ⬜ | ⬜ |
+| [02](https://adventofcode.com/2026/day/2) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [03](https://adventofcode.com/2026/day/3) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [04](https://adventofcode.com/2026/day/4) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [05](https://adventofcode.com/2026/day/5) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [06](https://adventofcode.com/2026/day/6) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [07](https://adventofcode.com/2026/day/7) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [08](https://adventofcode.com/2026/day/8) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [09](https://adventofcode.com/2026/day/9) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [10](https://adventofcode.com/2026/day/10) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [11](https://adventofcode.com/2026/day/11) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [12](https://adventofcode.com/2026/day/12) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+```mermaid
+xychart-beta
+    title "2026: días completos por lenguaje"
+    x-axis ["Java", "Python", "Rust", "C#", "C++"]
+    y-axis "Días" 0 --> 12
+    bar [0, 1, 0, 0, 0]
+```
+
+</details>
+
 <details>
 <summary><b>🎅 Progreso 2025</b> — 12/12 días · 24 ⭐ · verificado en los 5 lenguajes</summary>
 
@@ -72,6 +110,55 @@ Despliega cada sección para ver su información. Cada celda enlaza a la soluci�
 | [10](https://adventofcode.com/2025/day/10) | [✅](java/src/year_2025/Day_10_2025.java) | [✅](python/y2025/day10.py) | [✅](rust/src/solutions/y2025/day10.rs) | [✅](csharp/Solutions/Y2025/Day10.cs) | [✅](cpp/src/solutions/y2025/day10.cpp) |
 | [11](https://adventofcode.com/2025/day/11) | [✅](java/src/year_2025/Day_11_2025.java) | [✅](python/y2025/day11.py) | [✅](rust/src/solutions/y2025/day11.rs) | [✅](csharp/Solutions/Y2025/Day11.cs) | [✅](cpp/src/solutions/y2025/day11.cpp) |
 | [12](https://adventofcode.com/2025/day/12) | [✅](java/src/year_2025/Day_12_2025.java) | [✅](python/y2025/day12.py) | [✅](rust/src/solutions/y2025/day12.rs) | [✅](csharp/Solutions/Y2025/Day12.cs) | [✅](cpp/src/solutions/y2025/day12.cpp) |
+
+```mermaid
+xychart-beta
+    title "2025: días completos por lenguaje"
+    x-axis ["Java", "Python", "Rust", "C#", "C++"]
+    y-axis "Días" 0 --> 12
+    bar [12, 12, 12, 12, 12]
+```
+
+</details>
+
+<details>
+<summary><b>🎅 Progreso 2016</b> — 1/25 días · 2 ⭐ · verificado en 1 lenguaje</summary>
+
+| Día | ☕ Java | 🐍 Python | 🦀 Rust | 🟣 C# | ⚙️ C++ |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| [01](https://adventofcode.com/2016/day/1) | ⬜ | [✅](python/y2016/day01.py) | ⬜ | ⬜ | ⬜ |
+| [02](https://adventofcode.com/2016/day/2) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [03](https://adventofcode.com/2016/day/3) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [04](https://adventofcode.com/2016/day/4) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [05](https://adventofcode.com/2016/day/5) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [06](https://adventofcode.com/2016/day/6) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [07](https://adventofcode.com/2016/day/7) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [08](https://adventofcode.com/2016/day/8) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [09](https://adventofcode.com/2016/day/9) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [10](https://adventofcode.com/2016/day/10) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [11](https://adventofcode.com/2016/day/11) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [12](https://adventofcode.com/2016/day/12) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [13](https://adventofcode.com/2016/day/13) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [14](https://adventofcode.com/2016/day/14) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [15](https://adventofcode.com/2016/day/15) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [16](https://adventofcode.com/2016/day/16) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [17](https://adventofcode.com/2016/day/17) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [18](https://adventofcode.com/2016/day/18) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [19](https://adventofcode.com/2016/day/19) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [20](https://adventofcode.com/2016/day/20) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [21](https://adventofcode.com/2016/day/21) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [22](https://adventofcode.com/2016/day/22) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [23](https://adventofcode.com/2016/day/23) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [24](https://adventofcode.com/2016/day/24) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [25](https://adventofcode.com/2016/day/25) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+
+```mermaid
+xychart-beta
+    title "2016: días completos por lenguaje"
+    x-axis ["Java", "Python", "Rust", "C#", "C++"]
+    y-axis "Días" 0 --> 25
+    bar [0, 1, 0, 0, 0]
+```
 
 </details>
 
@@ -106,11 +193,22 @@ Despliega cada sección para ver su información. Cada celda enlaza a la soluci�
 | [24](https://adventofcode.com/2015/day/24) | [✅](java/src/year_2015/Day_24_2015.java) | [✅](python/y2015/day24.py) | [✅](rust/src/solutions/y2015/day24.rs) | [✅](csharp/Solutions/Y2015/Day24.cs) | [✅](cpp/src/solutions/y2015/day24.cpp) |
 | [25](https://adventofcode.com/2015/day/25) | [✅](java/src/year_2015/Day_25_2015.java) | [✅](python/y2015/day25.py) | [✅](rust/src/solutions/y2015/day25.rs) | [✅](csharp/Solutions/Y2015/Day25.cs) | [✅](cpp/src/solutions/y2015/day25.cpp) |
 
+```mermaid
+xychart-beta
+    title "2015: días completos por lenguaje"
+    x-axis ["Java", "Python", "Rust", "C#", "C++"]
+    y-axis "Días" 0 --> 25
+    bar [25, 25, 25, 25, 25]
+```
+
 </details>
 
-**Leyenda:** ✅ resuelto (enlaza al código) · ⬜ pendiente
+**Leyenda:** ✅ resuelto (enlaza al código) · 🟡 una parte pendiente · ⬜ pendiente
 
-**Totales:** 2015 y 2025 completos (74 ⭐ de 74 posibles: 50 + 24). Los 37 días están resueltos y verificados en los cinco lenguajes con las respuestas aceptadas por Advent of Code y con los ejemplos de cada enunciado. La última parte de 2015 (día 25) y la del día 12 de 2025 son estrellas finales gratuitas y no tienen puzzle.
+**Totales:** 78 ⭐ de 148 posibles en 4 ediciones · 39 días completos.
+La parte 2 del último día de cada edición es la estrella final gratuita (no tiene puzzle).
+
+<!-- PROGRESS:END -->
 
 <details>
 <summary><b>⏱️ Detalles de Java</b> — dificultad y tiempos</summary>
@@ -177,6 +275,8 @@ Advent_of_Code/
 ├── csharp/    # AdventOfCode.csproj, Core/, Solutions/YYYYYY/
 ├── cpp/       # CMakeLists.txt, src/core/, src/solutions/yYYYY/
 ├── scripts/new_day.py                 # generador de esqueletos
+├── scripts/update_progress.py         # regenera la sección Progreso (lo usa el workflow)
+├── .github/workflows/progress.yml     # actualiza el README en cada push a main
 ├── inputs/<año>/dayNN.txt             # LOCAL, ignorado por git
 ├── enunciados/<año>/dayNN.md          # LOCAL, ignorado por git
 ├── docs/CONVENCIONES.md               # contrato común
@@ -196,10 +296,10 @@ cd java                               # o el lenguaje que quieras; ver su README
 ## ➕ Añadir una solución
 
 1. Genera y escribe el día (ver [el resumen](#-resumen-cómo-empezar-una-solución)).
-2. En la tabla del año de este README, cambia ⬜ por `[✅](ruta/a/la/solución)` en la columna del lenguaje.
-3. Año nuevo: copia un bloque `<details>` de año y cambia el título y el nº de días (el puzzle es `https://adventofcode.com/<año>/day/<n>`).
+2. Commit por solución, p. ej. `feat(2025): día 3 en Rust`, y push a `main`.
+3. El workflow [Progreso](.github/workflows/progress.yml) regenera solo la sección [Progreso](#-progreso): tablas, resumen de cada año y gráficas (años nuevos incluidos). Después haz `git pull` para traerte su commit.
+   Para verlo antes en local: `python3 scripts/update_progress.py` (`--check` solo comprueba si está al día).
 4. Lenguaje nuevo: sigue «Añadir un lenguaje nuevo» en [docs/CONVENCIONES.md](docs/CONVENCIONES.md).
-5. Commit por solución, p. ej. `feat(2025): día 3 en Rust`.
 
 ## 🔒 Enunciados e inputs: no incluidos
 

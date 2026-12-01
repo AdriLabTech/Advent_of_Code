@@ -1,0 +1,44 @@
+# Regenera la sección «Progreso» del README (tablas, resumen por año y gráficas)
+# cada vez que cambia una solución en main. No necesita secretos: usa GITHUB_TOKEN.
+name: Progreso
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "java/src/**"
+      - "python/y*/**"
+      - "rust/src/solutions/**"
+      - "csharp/Solutions/**"
+      - "cpp/src/solutions/**"
+      - "scripts/update_progress.py"
+      - ".github/workflows/progress.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: progress
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Regenerar el progreso
+        run: python3 scripts/update_progress.py
+
+      - name: Commit si ha cambiado
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README al día, nada que commitear"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs(progreso): actualiza el progreso del README"
+          git push
