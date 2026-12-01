@@ -8,10 +8,10 @@
 [![License](https://img.shields.io/badge/Licencia-MIT-blue?style=for-the-badge)](LICENSE)
 
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-listo-blue?logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-listo-blue?logo=rust&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-listo-blue?logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-listo-blue?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-2015_·_2025-blue?logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-2015_·_2025-blue?logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-2015_·_2025-blue?logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-2015_·_2025-blue?logo=cplusplus&logoColor=white)
 
 [Lenguajes](#-lenguajes) · [Progreso](#-progreso) · [Empezar](#-empezar) · [Añadir una solución](#-añadir-una-solución) · [Reglas](#-enunciados-e-inputs-no-incluidos)
 
@@ -119,24 +119,51 @@ Despliega cada sección para ver su información. Cada celda enlaza a la soluci�
 
 | Día | Título (Java) | Parte 1 | Parte 2 | Dificultad | Tiempo |
 |-----|--------|:-------:|:-------:|:----------:|:------:|
-| 01 | [Día 1](java/src/year_2025/Day_01_2025.java) | ✅ | ✅ | ⭐ | 30ms |
-| 02 | [Día 2](java/src/year_2025/Day_02_2025.java) | ✅ | ✅ | ⭐ | 250ms |
-| 03 | [Día 3](java/src/year_2025/Day_03_2025.java) | ✅ | ✅ | ⭐⭐ | 90ms |
-| 04 | [Día 4](java/src/year_2025/Day_04_2025.java) | ✅ | ✅ | ⭐⭐⭐ | 26ms |
-| 05 | [Día 5](java/src/year_2025/Day_05_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐ | 7ms |
-| 06 | [Día 6](java/src/year_2025/Day_06_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐ | 50ms |
-| 07 | [Día 7](java/src/year_2025/Day_07_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐ | 28ms |
-| 08 | [Día 8](java/src/year_2025/Day_08_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐ | 328ms |
-| 09 | [Día 9](java/src/year_2025/Day_09_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐ | 68ms |
-| 10 | [Día 10](java/src/year_2025/Day_10_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐⭐⭐ | 753ms |
-| 11 | [Día 11](java/src/year_2025/Day_11_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐ | 9ms |
-| 12 | [Día 12](java/src/year_2025/Day_12_2025.java) | ✅ | - | ⭐⭐⭐⭐ | 20ms |
+| 01 | [Día 1](java/src/year_2025/Day_01_2025.java) | ✅ | ✅ | ⭐ | 3ms |
+| 02 | [Día 2](java/src/year_2025/Day_02_2025.java) | ✅ | ✅ | ⭐ | 2ms |
+| 03 | [Día 3](java/src/year_2025/Day_03_2025.java) | ✅ | ✅ | ⭐⭐ | 2ms |
+| 04 | [Día 4](java/src/year_2025/Day_04_2025.java) | ✅ | ✅ | ⭐⭐⭐ | 17ms |
+| 05 | [Día 5](java/src/year_2025/Day_05_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐ | 5ms |
+| 06 | [Día 6](java/src/year_2025/Day_06_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐ | 7ms |
+| 07 | [Día 7](java/src/year_2025/Day_07_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐ | 2ms |
+| 08 | [Día 8](java/src/year_2025/Day_08_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐ | 165ms |
+| 09 | [Día 9](java/src/year_2025/Day_09_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐ | 62ms |
+| 10 | [Día 10](java/src/year_2025/Day_10_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐⭐⭐ | 462ms |
+| 11 | [Día 11](java/src/year_2025/Day_11_2025.java) | ✅ | ✅ | ⭐⭐⭐⭐⭐⭐ | 3ms |
+| 12 | [Día 12](java/src/year_2025/Day_12_2025.java) | ✅ | - | ⭐⭐⭐⭐ | 2ms |
 
 **2015**
 
-| Día | Título (Java) | Parte 1 | Parte 2 | Dificultad | Tiempo |
-|-----|--------|:-------:|:-------:|:----------:|:------:|
-| 01 | [Día 1](java/src/year_2015/Day_01_2015.java) | ✅ | ✅ | ⭐ | 17ms |
+| Día | Título (Java) | Parte 1 | Parte 2 | Tiempo |
+|-----|--------|:-------:|:-------:|:------:|
+| 01 | [Día 1](java/src/year_2015/Day_01_2015.java) | ✅ | ✅ | 2ms |
+| 02 | [Día 2](java/src/year_2015/Day_02_2015.java) | ✅ | ✅ | 3ms |
+| 03 | [Día 3](java/src/year_2015/Day_03_2015.java) | ✅ | ✅ | 3ms |
+| 04 | [Día 4](java/src/year_2015/Day_04_2015.java) | ✅ | ✅ | 1009ms |
+| 05 | [Día 5](java/src/year_2015/Day_05_2015.java) | ✅ | ✅ | 3ms |
+| 06 | [Día 6](java/src/year_2015/Day_06_2015.java) | ✅ | ✅ | 157ms |
+| 07 | [Día 7](java/src/year_2015/Day_07_2015.java) | ✅ | ✅ | 2ms |
+| 08 | [Día 8](java/src/year_2015/Day_08_2015.java) | ✅ | ✅ | 3ms |
+| 09 | [Día 9](java/src/year_2015/Day_09_2015.java) | ✅ | ✅ | 3ms |
+| 10 | [Día 10](java/src/year_2015/Day_10_2015.java) | ✅ | ✅ | 80ms |
+| 11 | [Día 11](java/src/year_2015/Day_11_2015.java) | ✅ | ✅ | 74ms |
+| 12 | [Día 12](java/src/year_2015/Day_12_2015.java) | ✅ | ✅ | 3ms |
+| 13 | [Día 13](java/src/year_2015/Day_13_2015.java) | ✅ | ✅ | 3ms |
+| 14 | [Día 14](java/src/year_2015/Day_14_2015.java) | ✅ | ✅ | 1ms |
+| 15 | [Día 15](java/src/year_2015/Day_15_2015.java) | ✅ | ✅ | 18ms |
+| 16 | [Día 16](java/src/year_2015/Day_16_2015.java) | ✅ | ✅ | 1ms |
+| 17 | [Día 17](java/src/year_2015/Day_17_2015.java) | ✅ | ✅ | 3ms |
+| 18 | [Día 18](java/src/year_2015/Day_18_2015.java) | ✅ | ✅ | 46ms |
+| 19 | [Día 19](java/src/year_2015/Day_19_2015.java) | ✅ | ✅ | 3ms |
+| 20 | [Día 20](java/src/year_2015/Day_20_2015.java) | ✅ | ✅ | 54ms |
+| 21 | [Día 21](java/src/year_2015/Day_21_2015.java) | ✅ | ✅ | 1ms |
+| 22 | [Día 22](java/src/year_2015/Day_22_2015.java) | ✅ | ✅ | 6ms |
+| 23 | [Día 23](java/src/year_2015/Day_23_2015.java) | ✅ | ✅ | 2ms |
+| 24 | [Día 24](java/src/year_2015/Day_24_2015.java) | ✅ | ✅ | 275ms |
+| 25 | [Día 25](java/src/year_2015/Day_25_2015.java) | ✅ | - | 0ms |
+
+
+Tiempos medidos el 2026-11-23 en una sola pasada (JVM en frío, JDK 27) con mis inputs; son orientativos. El día 12 de 2025 y el 25 de 2015 no tienen parte 2.
 
 </details>
 
