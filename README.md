@@ -62,16 +62,16 @@ xychart-beta
     title "Estrellas por edición"
     x-axis ["2015", "2016", "2025", "2026"]
     y-axis "Estrellas" 0 --> 50
-    bar [50, 2, 24, 2]
+    bar [50, 2, 24, 4]
 ```
 
 <details>
-<summary><b>🎅 Progreso 2026</b> — 1/12 días · 2 ⭐ · verificado en 1 lenguaje</summary>
+<summary><b>🎅 Progreso 2026</b> — 2/12 días · 4 ⭐ · verificado en 1 lenguaje</summary>
 
 | Día | ☕ Java | 🐍 Python | 🦀 Rust | 🟣 C# | ⚙️ C++ |
 |:---:|:---:|:---:|:---:|:---:|:---:|
 | [01](https://adventofcode.com/2026/day/1) | ⬜ | [✅](python/y2026/day01.py) | ⬜ | ⬜ | ⬜ |
-| [02](https://adventofcode.com/2026/day/2) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [02](https://adventofcode.com/2026/day/2) | ⬜ | [✅](python/y2026/day02.py) | ⬜ | ⬜ | ⬜ |
 | [03](https://adventofcode.com/2026/day/3) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [04](https://adventofcode.com/2026/day/4) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [05](https://adventofcode.com/2026/day/5) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
@@ -88,7 +88,7 @@ xychart-beta
     title "2026: días completos por lenguaje"
     x-axis ["Java", "Python", "Rust", "C#", "C++"]
     y-axis "Días" 0 --> 12
-    bar [0, 1, 0, 0, 0]
+    bar [0, 2, 0, 0, 0]
 ```
 
 </details>
@@ -205,7 +205,7 @@ xychart-beta
 
 **Leyenda:** ✅ resuelto (enlaza al código) · 🟡 una parte pendiente · ⬜ pendiente
 
-**Totales:** 78 ⭐ de 148 posibles en 4 ediciones · 39 días completos.
+**Totales:** 80 ⭐ de 148 posibles en 4 ediciones · 40 días completos.
 La parte 2 del último día de cada edición es la estrella final gratuita (no tiene puzzle).
 
 <!-- PROGRESS:END -->
